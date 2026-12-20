@@ -11,6 +11,7 @@ public class Configurations {
     public ModelMapper modelMapper(){
         ModelMapper modelMapper = new ModelMapper();
         modelMapper.registerModule(new org.modelmapper.record.RecordModule());
+        modelMapper.getConfiguration().setSkipNullEnabled(true);
         return modelMapper;
     }
 

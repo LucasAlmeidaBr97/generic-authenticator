@@ -7,3 +7,10 @@ spring:
 
   jpa:
     show-sql: true
+  jackson:
+    serialization:
+      indent-output: true
+  
+  web:
+    error:
+      include-stacktrace: never

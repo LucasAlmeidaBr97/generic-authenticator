@@ -7,7 +7,7 @@ import lombok.Setter;
 
 @Getter
 @Setter
-public class CreateResponseDTO {
+public class ResponseDTO {
     private Long id;
     private String username;
     private String email;
