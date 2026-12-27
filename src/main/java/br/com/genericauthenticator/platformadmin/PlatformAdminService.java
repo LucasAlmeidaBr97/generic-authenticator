@@ -1,7 +1,5 @@
 package br.com.genericauthenticator.platformadmin;
 
-import java.util.List;
-import java.util.stream.Collectors;
 
 import org.modelmapper.ModelMapper;
 import org.springframework.data.domain.Page;
