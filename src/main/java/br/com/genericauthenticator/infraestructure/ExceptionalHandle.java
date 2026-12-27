@@ -38,6 +38,4 @@ public class ExceptionalHandle {
             this(error.getField(), error.getDefaultMessage());
         }
     }
-
-    private record ErrorMessageDTO(String message) {}
 }

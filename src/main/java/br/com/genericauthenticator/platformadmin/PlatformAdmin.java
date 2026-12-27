@@ -26,7 +26,7 @@ public class PlatformAdmin {
     private String username;
     private String email;
     private String passwordHash;
-    private LocalDateTime createdAt = LocalDateTime.now();;
+    private LocalDateTime createdAt = LocalDateTime.now();
 
     @Enumerated(EnumType.STRING)
     private Status platformAdminStatus = Status.ACTIVE;
