@@ -1,5 +1,6 @@
 package br.com.genericauthenticator.platformadmin;
 
+
 import org.modelmapper.ModelMapper;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
