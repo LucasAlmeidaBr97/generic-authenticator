@@ -10,7 +10,7 @@ import lombok.Setter;
 @Setter
 public class ClientUpdateRequestDTO {
     @Size(min = 8, max = 25, message = "O id do cliente deve ter pelo menos entre 8 a 30 caracteres")
-    private String clientName;
+    private String clientId;
 
     @Size(min = 8, max = 50, message = "O Nome deve ter pelo menos entre 8 a 50 caracteres")
     private String name;
@@ -23,7 +23,7 @@ public class ClientUpdateRequestDTO {
     @AssertTrue(message = "Pelo menos um campo deve ser informado para atualização")
     public boolean isAnyFieldPresent() {
         return clientStatus != null
-                || clientName != null
+                || clientId != null
                 || name != null
                 || description != null;
     }

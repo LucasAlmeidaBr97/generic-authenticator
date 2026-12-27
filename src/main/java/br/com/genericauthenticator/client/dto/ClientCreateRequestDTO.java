@@ -8,7 +8,7 @@ import lombok.Setter;
 @Setter
 public class ClientCreateRequestDTO {
     @NotBlank(message = "O id do cliente é obrigatório")
-    private String clientName;
+    private String clientId;
     @NotBlank(message = "O nome é obrigatório")
     private String name;
     @NotBlank(message = "A descrição é obrigatória")

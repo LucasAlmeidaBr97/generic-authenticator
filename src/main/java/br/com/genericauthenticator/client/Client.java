@@ -23,7 +23,7 @@ public class Client {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private long id;
-    private String clientName;
+    private String clientId;
     private String name;
     private String description;
     private LocalDateTime createdAt = LocalDateTime.now();

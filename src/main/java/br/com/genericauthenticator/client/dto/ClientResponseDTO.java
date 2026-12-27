@@ -10,7 +10,7 @@ import lombok.Setter;
 @Setter
 public class ClientResponseDTO {
     private Long id;
-    private String clientName;
+    private String clientId;
     private String name;
     private String description;
     private LocalDateTime createdAt;
