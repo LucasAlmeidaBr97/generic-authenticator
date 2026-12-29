@@ -50,4 +50,15 @@ public class ClientService {
         modelMapper.map(dto, client);
         return modelMapper.map(client, ClientResponseDTO.class);
     }
+
+    public Client getValidClientOrThrow(Long clientId) {
+        Client client = clientRepository.findById(clientId)
+                .orElseThrow(() -> new BusinessRuleException("Cliente não encontrado."));
+
+        if (client.getClientStatus() != ClientStatus.ACTIVE) {
+            throw new BusinessRuleException("O cliente informado está inativo ou bloqueado.");
+        }
+        return client;
+    }
+
 }

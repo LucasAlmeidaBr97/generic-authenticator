@@ -19,4 +19,6 @@ public class NewUserRequestDTO {
     @NotBlank(message = "A senha é obrigatória")
     @Size(min = 8, message = "A senha deve ter no mínimo 8 caracteres")
     private String passwordHash;
+
+    private Long clientId;
 }
